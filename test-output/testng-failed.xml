@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Banking Hybrid Automation Suite]">
+  <test thread-count="5" name="Banking UI and API Tests(failed)">
+    <classes>
+      <class name="com.banking.qa.tests.ui.BankingFlowTest">
+        <methods>
+          <include name="shutDown"/>
+          <include name="setUp"/>
+          <include name="openAccountAndFundTransferFlow"/>
+        </methods>
+      </class> <!-- com.banking.qa.tests.ui.BankingFlowTest -->
+    </classes>
+  </test> <!-- Banking UI and API Tests(failed) -->
+</suite> <!-- Failed suite [Banking Hybrid Automation Suite] -->

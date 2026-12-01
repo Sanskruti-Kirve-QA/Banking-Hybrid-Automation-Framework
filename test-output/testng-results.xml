@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T11:01:48 IST" name="Banking Hybrid Automation Suite" finished-at="2026-12-01T11:03:17 IST" duration-ms="88687">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T11:01:48 IST" name="Banking UI and API Tests" finished-at="2026-12-01T11:03:17 IST" duration-ms="88687">
+      <class name="com.banking.qa.tests.ui.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:01:48 IST" name="setUp" finished-at="2026-12-01T11:02:03 IST" duration-ms="15282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyValidLogin()[pri:1, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:03 IST" name="verifyValidLogin" finished-at="2026-12-01T11:02:09 IST" duration-ms="5185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidLogin -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:09 IST" name="shutDown" finished-at="2026-12-01T11:02:09 IST" duration-ms="319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:09 IST" name="setUp" finished-at="2026-12-01T11:02:22 IST" duration-ms="13303" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:22 IST" name="verifyInvalidLogin" data-provider="invalidLoginData" finished-at="2026-12-01T11:02:24 IST" duration-ms="1338" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[unknownUser99]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongPass123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[The username and password could not be verified.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidLogin -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:24 IST" name="shutDown" finished-at="2026-12-01T11:02:24 IST" duration-ms="295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:24 IST" name="setUp" finished-at="2026-12-01T11:02:37 IST" duration-ms="13337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:37 IST" name="verifyInvalidLogin" data-provider="invalidLoginData" finished-at="2026-12-01T11:02:38 IST" duration-ms="779" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Please enter a username and password.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidLogin -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:38 IST" name="shutDown" finished-at="2026-12-01T11:02:38 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:38 IST" name="setUp" finished-at="2026-12-01T11:02:52 IST" duration-ms="13838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:52 IST" name="verifyInvalidLogin" data-provider="invalidLoginData" finished-at="2026-12-01T11:02:53 IST" duration-ms="778" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[dave]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Please enter a username and password.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidLogin -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:53 IST" name="shutDown" finished-at="2026-12-01T11:02:53 IST" duration-ms="305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+      </class> <!-- com.banking.qa.tests.ui.LoginTest -->
+      <class name="com.banking.qa.tests.ui.BankingFlowTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.BankingFlowTest@b3ca52e]" started-at="2026-12-01T11:02:53 IST" name="setUp" finished-at="2026-12-01T11:03:07 IST" duration-ms="13590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="openAccountAndFundTransferFlow()[pri:0, instance:com.banking.qa.tests.ui.BankingFlowTest@b3ca52e]" started-at="2026-12-01T11:03:07 IST" name="openAccountAndFundTransferFlow" finished-at="2026-12-01T11:03:16 IST" duration-ms="9493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAccountAndFundTransferFlow -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.BankingFlowTest@b3ca52e]" started-at="2026-12-01T11:03:16 IST" name="shutDown" finished-at="2026-12-01T11:03:17 IST" duration-ms="362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+      </class> <!-- com.banking.qa.tests.ui.BankingFlowTest -->
+    </test> <!-- Banking UI and API Tests -->
+  </suite> <!-- Banking Hybrid Automation Suite -->
+</testng-results>

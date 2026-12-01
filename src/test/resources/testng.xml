@@ -3,6 +3,7 @@
     <test name="Banking UI and API Tests">
         <classes>
             <class name="com.banking.qa.tests.ui.LoginTest"/>
+            <class name="com.banking.qa.tests.ui.BankingFlowTest"/>
         </classes>
     </test>
 </suite>
