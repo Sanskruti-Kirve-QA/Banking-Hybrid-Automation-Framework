@@ -3,13 +3,13 @@
 <suite name="Failed suite [Banking Hybrid Automation Suite]">
   <test thread-count="5" name="Banking UI and API Tests(failed)">
     <classes>
-      <class name="com.banking.qa.tests.ui.BankingFlowTest">
+      <class name="com.banking.qa.tests.api.HybridBankingApiTest">
         <methods>
+          <include name="verifyFundTranferViaUiAndBackendApi"/>
           <include name="shutDown"/>
           <include name="setUp"/>
-          <include name="openAccountAndFundTransferFlow"/>
         </methods>
-      </class> <!-- com.banking.qa.tests.ui.BankingFlowTest -->
+      </class> <!-- com.banking.qa.tests.api.HybridBankingApiTest -->
     </classes>
   </test> <!-- Banking UI and API Tests(failed) -->
 </suite> <!-- Failed suite [Banking Hybrid Automation Suite] -->

@@ -1,29 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-01T11:01:48 IST" name="Banking Hybrid Automation Suite" finished-at="2026-12-01T11:03:17 IST" duration-ms="88687">
+  <suite started-at="2026-12-05T12:58:55 IST" name="Banking Hybrid Automation Suite" finished-at="2026-12-05T13:00:55 IST" duration-ms="120082">
     <groups>
     </groups>
-    <test started-at="2026-12-01T11:01:48 IST" name="Banking UI and API Tests" finished-at="2026-12-01T11:03:17 IST" duration-ms="88687">
-      <class name="com.banking.qa.tests.ui.LoginTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:01:48 IST" name="setUp" finished-at="2026-12-01T11:02:03 IST" duration-ms="15282" status="PASS">
+    <test started-at="2026-12-05T12:58:55 IST" name="Banking UI and API Tests" finished-at="2026-12-05T13:00:55 IST" duration-ms="120082">
+      <class name="com.banking.qa.tests.api.HybridBankingApiTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.api.HybridBankingApiTest@710f4dc7]" started-at="2026-12-05T13:00:26 IST" name="setUp" finished-at="2026-12-05T13:00:40 IST" duration-ms="13740" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyValidLogin()[pri:1, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:03 IST" name="verifyValidLogin" finished-at="2026-12-01T11:02:09 IST" duration-ms="5185" status="PASS">
+        <test-method signature="verifyFundTranferViaUiAndBackendApi()[pri:0, instance:com.banking.qa.tests.api.HybridBankingApiTest@710f4dc7]" started-at="2026-12-05T13:00:40 IST" name="verifyFundTranferViaUiAndBackendApi" finished-at="2026-12-05T13:00:55 IST" duration-ms="15021" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyValidLogin -->
-        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:09 IST" name="shutDown" finished-at="2026-12-01T11:02:09 IST" duration-ms="319" status="PASS">
+        </test-method> <!-- verifyFundTranferViaUiAndBackendApi -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.api.HybridBankingApiTest@710f4dc7]" started-at="2026-12-05T13:00:55 IST" name="shutDown" finished-at="2026-12-05T13:00:55 IST" duration-ms="379" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- shutDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:09 IST" name="setUp" finished-at="2026-12-01T11:02:22 IST" duration-ms="13303" status="PASS">
+      </class> <!-- com.banking.qa.tests.api.HybridBankingApiTest -->
+      <class name="com.banking.qa.tests.ui.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:58:56 IST" name="setUp" finished-at="2026-12-05T12:59:13 IST" duration-ms="16995" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:22 IST" name="verifyInvalidLogin" data-provider="invalidLoginData" finished-at="2026-12-01T11:02:24 IST" duration-ms="1338" status="PASS">
+        <test-method signature="verifyValidLogin()[pri:1, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:59:13 IST" name="verifyValidLogin" finished-at="2026-12-05T12:59:17 IST" duration-ms="4396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidLogin -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:59:17 IST" name="shutDown" finished-at="2026-12-05T12:59:19 IST" duration-ms="2034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:59:19 IST" name="setUp" finished-at="2026-12-05T12:59:34 IST" duration-ms="14659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:59:34 IST" name="verifyInvalidLogin" data-provider="invalidLoginData" finished-at="2026-12-05T12:59:35 IST" duration-ms="1101" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -44,15 +58,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyInvalidLogin -->
-        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:24 IST" name="shutDown" finished-at="2026-12-01T11:02:24 IST" duration-ms="295" status="PASS">
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:59:35 IST" name="shutDown" finished-at="2026-12-05T12:59:35 IST" duration-ms="358" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- shutDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:24 IST" name="setUp" finished-at="2026-12-01T11:02:37 IST" duration-ms="13337" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:59:35 IST" name="setUp" finished-at="2026-12-05T12:59:49 IST" duration-ms="13704" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:37 IST" name="verifyInvalidLogin" data-provider="invalidLoginData" finished-at="2026-12-01T11:02:38 IST" duration-ms="779" status="PASS">
+        <test-method signature="verifyInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:59:49 IST" name="verifyInvalidLogin" data-provider="invalidLoginData" finished-at="2026-12-05T12:59:50 IST" duration-ms="953" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -73,15 +87,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyInvalidLogin -->
-        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:38 IST" name="shutDown" finished-at="2026-12-01T11:02:38 IST" duration-ms="333" status="PASS">
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:59:50 IST" name="shutDown" finished-at="2026-12-05T12:59:50 IST" duration-ms="578" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- shutDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:38 IST" name="setUp" finished-at="2026-12-01T11:02:52 IST" duration-ms="13838" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T12:59:50 IST" name="setUp" finished-at="2026-12-05T13:00:04 IST" duration-ms="13172" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:52 IST" name="verifyInvalidLogin" data-provider="invalidLoginData" finished-at="2026-12-01T11:02:53 IST" duration-ms="778" status="PASS">
+        <test-method signature="verifyInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T13:00:04 IST" name="verifyInvalidLogin" data-provider="invalidLoginData" finished-at="2026-12-05T13:00:04 IST" duration-ms="808" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -102,21 +116,21 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyInvalidLogin -->
-        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@139982de]" started-at="2026-12-01T11:02:53 IST" name="shutDown" finished-at="2026-12-01T11:02:53 IST" duration-ms="305" status="PASS">
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.LoginTest@217ed35e]" started-at="2026-12-05T13:00:04 IST" name="shutDown" finished-at="2026-12-05T13:00:05 IST" duration-ms="390" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- shutDown -->
       </class> <!-- com.banking.qa.tests.ui.LoginTest -->
       <class name="com.banking.qa.tests.ui.BankingFlowTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.BankingFlowTest@b3ca52e]" started-at="2026-12-01T11:02:53 IST" name="setUp" finished-at="2026-12-01T11:03:07 IST" duration-ms="13590" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.qa.tests.ui.BankingFlowTest@2925bf5b]" started-at="2026-12-05T13:00:05 IST" name="setUp" finished-at="2026-12-05T13:00:18 IST" duration-ms="13217" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="openAccountAndFundTransferFlow()[pri:0, instance:com.banking.qa.tests.ui.BankingFlowTest@b3ca52e]" started-at="2026-12-01T11:03:07 IST" name="openAccountAndFundTransferFlow" finished-at="2026-12-01T11:03:16 IST" duration-ms="9493" status="PASS">
+        <test-method signature="openAccountAndFundTransferFlow()[pri:0, instance:com.banking.qa.tests.ui.BankingFlowTest@2925bf5b]" started-at="2026-12-05T13:00:18 IST" name="openAccountAndFundTransferFlow" finished-at="2026-12-05T13:00:26 IST" duration-ms="7888" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openAccountAndFundTransferFlow -->
-        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.BankingFlowTest@b3ca52e]" started-at="2026-12-01T11:03:16 IST" name="shutDown" finished-at="2026-12-01T11:03:17 IST" duration-ms="362" status="PASS">
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:com.banking.qa.tests.ui.BankingFlowTest@2925bf5b]" started-at="2026-12-05T13:00:26 IST" name="shutDown" finished-at="2026-12-05T13:00:26 IST" duration-ms="484" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- shutDown -->

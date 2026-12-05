@@ -32,7 +32,6 @@
             <groupId>io.rest-assured</groupId>
             <artifactId>rest-assured</artifactId>
             <version>${restassured.version}</version>
-            <scope>test</scope>
         </dependency>
 
         <!-- JSON Schema Validator for API Response Validation -->
@@ -40,7 +39,6 @@
             <groupId>io.rest-assured</groupId>
             <artifactId>json-schema-validator</artifactId>
             <version>${restassured.version}</version>
-            <scope>test</scope>
         </dependency>
 
         <!-- TestNG Test Runner -->
