@@ -9,14 +9,7 @@ public class BankingApiClient
 	private String baseUri;
 	
 	public BankingApiClient()
-	{
-		//String configuredUrl = ConfigReader.getProperty("apiBaseUrl");
-       // this.baseUri = (configuredUrl != null && configuredUrl.contains("parabank.parasoft.com"))
-         //       ? configuredUrl.trim()
-           //     : "https://"+"parabank"+"://";
-		
-		// "https://parabank.parasoft.com"+"://";
-		
+	{		
 		this.baseUri =ConfigReader.getProperty("apiBaseUrl");
 	}
 	
