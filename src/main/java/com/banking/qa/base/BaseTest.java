@@ -1,6 +1,11 @@
 package com.banking.qa.base;
 
+import java.io.File;
+import java.io.IOException;
 import java.time.Duration;
+import org.apache.commons.io.FileUtils;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -12,7 +17,8 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import com.banking.qa.utils.ConfigReader;
 
-public class BaseTest {
+public class BaseTest 
+{
 		protected WebDriver driver;
 		
 		@BeforeMethod
@@ -21,9 +27,15 @@ public class BaseTest {
 		{
 			ChromeOptions options=new ChromeOptions();
 			
-			if(Boolean.parseBoolean(ConfigReader.getProperty("headless")))
+			
+			String headlessMode =System.getProperty("headless",ConfigReader.getProperty("headless"));
+			
+			if(Boolean.parseBoolean(headlessMode))
 			{
 				options.addArguments("--headless=new");
+				options.addArguments("--no-sandbox");
+				options.addArguments("--disable-dev-shm-usage");
+				options.addArguments("--window-size=1920,1080");
 			}
 			
 			driver= new ChromeDriver(options);
@@ -33,7 +45,6 @@ public class BaseTest {
 			
 			handleCookies();
 		}
-		
 		private void handleCookies()
 		{
 			try 
@@ -49,8 +60,26 @@ public class BaseTest {
 				//If no cookie prompt appears, continue.
 			}
 			
-		}		
-		
+		}	
+		public WebDriver getDriver()
+		{
+			return driver;
+		}
+		public static String captureScreenshot(WebDriver driver, String testName)
+		{
+			String screenShotDir=System.getProperty("user.dir")+"/reports/screenshots/";
+			new File(screenShotDir).mkdirs();
+			String filePath=screenShotDir+testName+"_"+System.currentTimeMillis();
+			File srcFile=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+			try
+			{
+				FileUtils.copyFile(srcFile, new File(filePath));
+			}catch(IOException e)
+			{
+				e.printStackTrace();
+			}
+			return filePath;
+		}
 		@AfterMethod
 		public void shutDown()
 		{

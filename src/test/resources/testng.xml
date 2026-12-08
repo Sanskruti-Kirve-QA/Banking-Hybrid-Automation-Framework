@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <suite name="Banking Hybrid Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.banking.qa.listeners.TestListener"/>
+    </listeners>
     <test name="Banking UI and API Tests">
         <classes>
             <class name="com.banking.qa.tests.ui.LoginTest"/>

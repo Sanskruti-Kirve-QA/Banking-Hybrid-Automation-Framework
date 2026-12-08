@@ -1,8 +1,11 @@
 package com.banking.qa.pages;
 
+import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 public class LoginPage 
 {
 	private WebDriver driver;
@@ -25,6 +28,8 @@ public class LoginPage
 	
 	public String getPageTitle()
 	{
+		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(10));
+		wait.until(ExpectedConditions.not(ExpectedConditions.titleContains("Welcome")));
 		return driver.getTitle();
 	}
 }

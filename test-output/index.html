@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Banking_Hybrid_Automation_Suite" class="navigator-link">
-              <span class="suite-name border-passed">Banking Hybrid Automation Suite</span>
+              <span class="suite-name border-failed">Banking Hybrid Automation Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">6 methods,   6 passed</span>
+                    <span class="method-stats">6 methods, 1 failed,   5 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Banking_Hybrid_Automation_Suite" class="hide-methods failed suite-Banking_Hybrid_Automation_Suite"> (hide)</a> <!-- hide-methods failed suite-Banking_Hybrid_Automation_Suite -->
+                      <a href="#" panel-name="suite-Banking_Hybrid_Automation_Suite" class="show-methods failed suite-Banking_Hybrid_Automation_Suite"> (show)</a> <!-- show-methods failed suite-Banking_Hybrid_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Banking_Hybrid_Automation_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Banking_Hybrid_Automation_Suite" title="com.banking.qa.tests.api.HybridBankingApiTest" class="method navigator-link" hash-for-method="verifyFundTranferViaUiAndBackendApi">verifyFundTranferViaUiAndBackendApi</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Banking_Hybrid_Automation_Suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -104,11 +118,6 @@
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Banking_Hybrid_Automation_Suite" title="com.banking.qa.tests.ui.BankingFlowTest" class="method navigator-link" hash-for-method="openAccountAndFundTransferFlow">openAccountAndFundTransferFlow</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Banking_Hybrid_Automation_Suite" title="com.banking.qa.tests.api.HybridBankingApiTest" class="method navigator-link" hash-for-method="verifyFundTranferViaUiAndBackendApi">verifyFundTranferViaUiAndBackendApi</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -143,6 +152,34 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Banking_Hybrid_Automation_Suite" class="panel Banking_Hybrid_Automation_Suite">
+          <div class="suite-Banking_Hybrid_Automation_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.banking.qa.tests.api.HybridBankingApiTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFundTranferViaUiAndBackendApi">
+                  </a> <!-- verifyFundTranferViaUiAndBackendApi -->
+                  <span class="method-name">verifyFundTranferViaUiAndBackendApi</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for number of elements found by By.cssSelector: #fromAccountId option to be more than &quot;0&quot;. Current number: &quot;0&quot; (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.25.0&apos;, revision: &apos;8a8aea2337&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51745}, goog:processID: 7868, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51745/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e064ce294fc304a708682847301c5ee2
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.banking.qa.pages.OpenNewAccountPage.openAccount(OpenNewAccountPage.java:34)
+	at com.banking.qa.tests.api.HybridBankingApiTest.verifyFundTranferViaUiAndBackendApi(HybridBankingApiTest.java:32)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Banking_Hybrid_Automation_Suite-class-failed -->
           <div class="suite-Banking_Hybrid_Automation_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -154,21 +191,6 @@
                   <a name="openAccountAndFundTransferFlow">
                   </a> <!-- openAccountAndFundTransferFlow -->
                   <span class="method-name">openAccountAndFundTransferFlow</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Banking_Hybrid_Automation_Suite-class-passed -->
-          <div class="suite-Banking_Hybrid_Automation_Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">com.banking.qa.tests.api.HybridBankingApiTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="verifyFundTranferViaUiAndBackendApi">
-                  </a> <!-- verifyFundTranferViaUiAndBackendApi -->
-                  <span class="method-name">verifyFundTranferViaUiAndBackendApi</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -222,6 +244,9 @@
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
 &lt;suite name=&quot;Banking Hybrid Automation Suite&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.banking.qa.listeners.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Banking UI and API Tests&quot;&gt;
     &lt;classes&gt;
       &lt;class name=&quot;com.banking.qa.tests.ui.LoginTest&quot;/&gt;
@@ -268,34 +293,34 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(6);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'verifyFundTranferViaUiAndBackendApi')
-data.setCell(0, 2, 'com.banking.qa.tests.api.HybridBankingApiTest')
-data.setCell(0, 3, 15021);
+data.setCell(0, 1, 'verifyInvalidLogin')
+data.setCell(0, 2, 'com.banking.qa.tests.ui.LoginTest')
+data.setCell(0, 3, 38341);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'openAccountAndFundTransferFlow')
-data.setCell(1, 2, 'com.banking.qa.tests.ui.BankingFlowTest')
-data.setCell(1, 3, 7888);
+data.setCell(1, 1, 'verifyFundTranferViaUiAndBackendApi')
+data.setCell(1, 2, 'com.banking.qa.tests.api.HybridBankingApiTest')
+data.setCell(1, 3, 25600);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'verifyValidLogin')
-data.setCell(2, 2, 'com.banking.qa.tests.ui.LoginTest')
-data.setCell(2, 3, 4396);
+data.setCell(2, 1, 'openAccountAndFundTransferFlow')
+data.setCell(2, 2, 'com.banking.qa.tests.ui.BankingFlowTest')
+data.setCell(2, 3, 8822);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'verifyInvalidLogin')
+data.setCell(3, 1, 'verifyValidLogin')
 data.setCell(3, 2, 'com.banking.qa.tests.ui.LoginTest')
-data.setCell(3, 3, 1101);
+data.setCell(3, 3, 7298);
 data.setCell(4, 0, 4)
 data.setCell(4, 1, 'verifyInvalidLogin')
 data.setCell(4, 2, 'com.banking.qa.tests.ui.LoginTest')
-data.setCell(4, 3, 953);
+data.setCell(4, 3, 1749);
 data.setCell(5, 0, 5)
 data.setCell(5, 1, 'verifyInvalidLogin')
 data.setCell(5, 2, 'com.banking.qa.tests.ui.LoginTest')
-data.setCell(5, 3, 808);
+data.setCell(5, 3, 1583);
 window.suiteTableData['Banking_Hybrid_Automation_Suite']= { tableData: data, tableDiv: 'times-div-Banking_Hybrid_Automation_Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 30 seconds</span>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
               <div id="times-div-Banking_Hybrid_Automation_Suite">
               </div> <!-- times-div-Banking_Hybrid_Automation_Suite -->
             </div> <!-- times-div -->
@@ -328,77 +353,79 @@ return data;
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">verifyValidLogin</span>
-                <span class="method-start">17000 ms</span>
+                <span class="method-start">23457 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">shutDown</span>
-                <span class="method-start">21411 ms</span>
+                <span class="method-start">30775 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">23461 ms</span>
+                <span class="method-start">31278 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">verifyInvalidLogin(unknownUser99, wrongPass123, The username and password could not be verified.)</span>
-                <span class="method-start">38120 ms</span>
+                <span class="method-start">45486 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">shutDown</span>
-                <span class="method-start">39226 ms</span>
+                <span class="method-start">83831 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">39585 ms</span>
+                <span class="method-start">84219 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">verifyInvalidLogin(, , Please enter a username and password.)</span>
-                <span class="method-start">53289 ms</span>
+                <span class="method-start">100542 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">shutDown</span>
-                <span class="method-start">54245 ms</span>
+                <span class="method-start">102131 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">54824 ms</span>
+                <span class="method-start">102500 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">verifyInvalidLogin(dave, , Please enter a username and password.)</span>
-                <span class="method-start">67997 ms</span>
+                <span class="method-start">117338 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">shutDown</span>
-                <span class="method-start">68817 ms</span>
+                <span class="method-start">119091 ms</span>
               </div> <!-- configuration-method after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.banking.qa.tests.ui.BankingFlowTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">69210 ms</span>
+                <span class="method-start">119468 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">openAccountAndFundTransferFlow</span>
-                <span class="method-start">82428 ms</span>
+                <span class="method-start">134712 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">shutDown</span>
-                <span class="method-start">90324 ms</span>
+                <span class="method-start">143542 ms</span>
               </div> <!-- configuration-method after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.banking.qa.tests.api.HybridBankingApiTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">90810 ms</span>
+                <span class="method-start">143947 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
+                <img src="failed.png">
+                </img>
                 <span class="method-name">verifyFundTranferViaUiAndBackendApi</span>
-                <span class="method-start">104550 ms</span>
+                <span class="method-start">158682 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">shutDown</span>
-                <span class="method-start">119574 ms</span>
+                <span class="method-start">184570 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
