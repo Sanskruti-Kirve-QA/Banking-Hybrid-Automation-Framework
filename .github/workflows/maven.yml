@@ -12,7 +12,6 @@ on:
 jobs:
   run-automation-suite:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -33,9 +32,9 @@ jobs:
         run: mvn test -Dheadless=true
 
       - name: Upload ExtentReports
-       if: always()
-       uses: actions/upload-artifact@v4
-       with:
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
           name: Automation-Test-Report
           path: reports/
           retention-days: 14
