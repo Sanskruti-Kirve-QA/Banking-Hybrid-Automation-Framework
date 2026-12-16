@@ -2,6 +2,7 @@
 # Banking Hybrid Automation Framework (UI + API)
 
 An end-to-end **Hybrid Test Automation Framework** built from scratch in **Java 17**, **Selenium WebDriver 4**, **Rest Assured**, **TestNG**, and **ExtentReports**, integrated with **GitHub Actions CI/CD** for the ParaBank Online Banking application.
+
 ![Banking Hybrid Automation CI](https://github.com)
 
 ## Tech Stack
