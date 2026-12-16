@@ -1,3 +1,4 @@
+![ExtentReports Dashboard](docs/extent-report.png)
 ![Banking Hybrid Automation CI](https://github.com)
 # Banking Hybrid Automation Framework (UI + API)
 
